@@ -66,7 +66,8 @@
 		<link href="https://id.loc.gov/authorities/names/n84178541.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
 		<dc:contributor id="transcriber-1">Colin Choat</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Choat, Colin</meta>
+		<meta property="file-as" refines="#transcriber-1">Choat, Colinin</meta>
+		<meta property="schema:alternateName" refines="#transcriber-1">Col Choat</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Gordon Hobley</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Hobley, Gordon</meta>
